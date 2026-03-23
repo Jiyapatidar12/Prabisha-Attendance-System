@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -48,3 +49,7 @@ export default tseslint.config({
   },
 })
 ```
+=======
+# Prabisha-Attendance-System
+QR-based employee attendance system with admin dashboard and real-time reports.
+>>>>>>> c03d38e0a83bf821b012568078de15eb95974673
